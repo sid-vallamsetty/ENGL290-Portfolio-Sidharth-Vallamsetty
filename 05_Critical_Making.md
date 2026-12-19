@@ -6,7 +6,7 @@ My Critical Essay was about the effects of AI. I primarily covered how the marke
 
 I cited several sources that we covered in class, including the Meta article about layoffs and the study about how replaceable labor can be, focusing on the relationship between manual labor and technology and how the two can work together.
 
-## Critical Making — Finding Value in Older Technology
+## Critical Making — FredOS
 
 My Critical Making Project, on the other hand, dealt with more human emotions, like grief and secrecy, but I wanted to portray them through an outdated medium resembling a Unix machine.
 
@@ -17,6 +17,9 @@ I wanted to do so primarily because I was inspired by our MITH visit, but also t
 A parallel I'd draw between the two projects is that they both handle concepts of replaceability. Although the first project was more about the replaceability of human labor and the second was about the replaceability of older technology, both projects argue that things are simply not as replaceable as we're led to believe.
 
 Through my Critical Essay, I was able to examine this argument through research and academic critique. Through my Critical Making Project, I was able to put a similar argument into practice by demonstrating the creative potential of an older technological medium.
+
+## Critical Making Project
+![alt text](image.png)
 
 ## Patch Notes
 
