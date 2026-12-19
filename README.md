@@ -1,13 +1,35 @@
-# Hello!
+# The Digital Refactored
 
-## Welcome to my ENGL290 Portfolio!
+### ENGL290 — Fall 2026 Final Portfolio
+**Sidharth Vallamsetty**
 
-Feel free to take a look around the files in this repository and check out the individual things that made this semester
-such a great one. I chose this medium because of its versatility. Since repositories in Github organize all of the files
-cleanly and in accordance with their parent folder it was especially a good choice for displaying the large amount of 
-information for this portfolio. Not to mention the medium has more significant impact because the project was written
-entirely in an IDE with VSCode and much of the algorithms unit was about biases in algorithms and the broader definition
-of what makes code code. As a result, I wanted to explore that aspect a little more primarily because I am a Computer Science
-Major in a Digital Studies class. 
+## About This Repository
 
-Anyways though, the portfolio is organized in folders for each of the individual components of the project. 
+This repository documents the evolution of my understanding of the digital throughout ENGL290. Each file represents a different aspect of my experience in the course, including readings, class activities, critical making, and personal reflections.
+
+Rather than documenting the development of a piece of software, this repository documents the development of my own thinking.
+
+## Repository Contents
+
+| File | Description |
+| --- | --- |
+| [01 — Algorithms and Blackboxing](01-Algorithms_Blackboxing.md) | Exploring algorithms and the systems hidden behind digital interfaces. |
+| [02 — Code](02_Code.md) | Reflecting on code beyond its technical functionality. |
+| [03 — Maintenance and Repair](03_Maintenance_and_Repair.md) | Examining the importance of maintaining and preserving technology. |
+| [04 — Twine](04_Twine.md) | Exploring interactive storytelling and digital experiences. |
+| [05 — Critical Making](05_Critical_Making.md) | Reflecting on the relationship between academic critique and creative production. |
+| [06 — Peer Projects](06_Peer_Projects.md) | Learning from the Critical Making Projects of my classmates. |
+| [07 — Reading Responses](07_Reading_Responses.md) | Revisiting earlier versions of my thinking. |
+| [Changelog](CHANGELOG.md) | Documenting changes in my understanding throughout the semester. |
+
+## Repository Information
+
+- **Language:** Markdown
+- **Dependencies:** Course readings, discussions, and experiences
+- **Development Period:** Fall 2026
+- **Version:** 1.0
+- **Status:** Semester complete; understanding still under development.
+
+---
+
+*Not every update requires replacing what came before. Sometimes, it requires understanding why it was there in the first place.*
