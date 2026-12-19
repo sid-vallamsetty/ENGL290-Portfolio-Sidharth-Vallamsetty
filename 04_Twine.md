@@ -18,4 +18,4 @@ The Twine game's HTML file is also included in this directory if you want to dow
 
 ![Screenshot of my Twine story](TwineStory.png)
 
-[Download the Twin Game](TwineGame.html)
+[Download the Twine Game](TwineGame.html)
