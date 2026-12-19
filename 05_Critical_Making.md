@@ -19,7 +19,7 @@ A parallel I'd draw between the two projects is that they both handle concepts o
 Through my Critical Essay, I was able to examine this argument through research and academic critique. Through my Critical Making Project, I was able to put a similar argument into practice by demonstrating the creative potential of an older technological medium.
 
 ## Critical Making Project
-![alt text](image.png)
+![alt text](FredOS.png)
 
 ## Patch Notes
 

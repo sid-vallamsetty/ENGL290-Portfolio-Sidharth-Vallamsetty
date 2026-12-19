@@ -5,21 +5,21 @@
 
 ## About This Repository
 
-This repository documents the evolution of my understanding of the digital throughout ENGL290. Each file represents a different aspect of my experience in the course, including readings, class activities, critical making, and personal reflections.
+This repository documents my journey through ENGL290 and the many things I learned about what Digital Studies as field is.
 
-Rather than documenting the development of a piece of software, this repository documents the development of my own thinking.
+This repository serves to show what changed and what didn't throughout this semester long ride.
 
 ## Repository Contents
 
 | File | Description |
 | --- | --- |
-| [01 — Algorithms and Blackboxing](01-Algorithms_Blackboxing.md) | Exploring algorithms and the systems hidden behind digital interfaces. |
-| [02 — Code](02_Code.md) | Reflecting on code beyond its technical functionality. |
-| [03 — Maintenance and Repair](03_Maintenance_and_Repair.md) | Examining the importance of maintaining and preserving technology. |
-| [04 — Twine](04_Twine.md) | Exploring interactive storytelling and digital experiences. |
-| [05 — Critical Making](05_Critical_Making.md) | Reflecting on the relationship between academic critique and creative production. |
-| [06 — Peer Projects](06_Peer_Projects.md) | Learning from the Critical Making Projects of my classmates. |
-| [07 — Reading Responses](07_Reading_Responses.md) | Revisiting earlier versions of my thinking. |
+| [01 — Algorithms and Blackboxing](01-Algorithms_Blackboxing.md) | Exploring hidden algorithms in digital interfaces. |
+| [02 — Code](02_Code.md) | Reflecting on code bare functionality. |
+| [03 — Maintenance and Repair](03_Maintenance_and_Repair.md) | Examining the importance of maintaining technology. |
+| [04 — Twine](04_Twine.md) | Exploring interactive storytelling. |
+| [05 — Critical Making](05_Critical_Making.md) | Reflecting on the comparison between critique and production of technology. |
+| [06 — Peer Projects](06_Peer_Projects.md) | Learning from others' Critical Making Projects. |
+| [07 — Reading Responses](07_Reading_Responses.md) | Revisiting my thinking. |
 | [Changelog](CHANGELOG.md) | Documenting changes in my understanding throughout the semester. |
 
 ## Repository Information
@@ -32,4 +32,4 @@ Rather than documenting the development of a piece of software, this repository 
 
 ---
 
-*Not every update requires replacing what came before. Sometimes, it requires understanding why it was there in the first place.*
+*You don't have to replace everything anytime something new comes about. It helps to know why it was there in the first place.*

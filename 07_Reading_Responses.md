@@ -5,7 +5,7 @@ Throughout the semester, my understanding of certain topics evolved, while some 
 
 ## Reading Response 1 — Automation and Sustainability
 
-![Handwritten reading response on automation and sustainability](IMG_3632.jpg)
+![Handwritten reading response on automation and sustainability](ReadingResponse1.jpg)
 
 From the time I wrote this reading response to now, I don't think my thought process has changed too much. I am still glad that people recognize that the best technology isn't necessarily the one that automates the most, but rather the one that is the most sustainable.
 
@@ -15,7 +15,7 @@ Not to mention, I think I have a slightly unpopular opinion here, but I feel tha
 
 ## Reading Response 2 — Gaming and Digital Ownership
 
-![Handwritten reading response on the gaming industry](IMG_3633.jpg)
+![Handwritten reading response on the gaming industry](ReadingResponse2.jpg)
 
 I also echo the same sentiment as I did when I first wrote this reading response. It's interesting to track the progress of indie gaming and the gaming industry as a whole.
 
